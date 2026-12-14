@@ -1,0 +1,992 @@
+/* =========================================
+   EL OJO DE RUBÍ
+   Hoja de estilos general
+========================================= */
+
+/* 1. VARIABLES Y CONFIGURACIÓN GENERAL */
+
+:root {
+    --verde: #78A94D;
+    --verde-oscuro: #315B36;
+    --verde-profundo: #233F29;
+    --verde-suave: #D9E5C9;
+    --crema: #F5F1E7;
+    --blanco: #FFFEFA;
+    --rojo-rubi: #A8323E;
+    --negro: #292522;
+    --gris: #77736D;
+    --gris-claro: #E8E4DA;
+
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: Arial, Helvetica, sans-serif;
+
+    --sombra: 0 12px 35px rgba(35, 63, 41, 0.10);
+    --transicion: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--sans);
+    background: var(--crema);
+    color: var(--negro);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    background: var(--verde);
+    color: var(--blanco);
+}
+
+
+/* =========================================
+   2. PANTALLA DE BIENVENIDA
+========================================= */
+
+.pagina-bienvenida {
+    background: var(--verde);
+    overflow: hidden;
+}
+
+.pantalla-bienvenida {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: var(--verde);
+    cursor: pointer;
+}
+
+.logo-bienvenida {
+    width: min(78%, 650px);
+    max-height: 80vh;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.pantalla-bienvenida:hover .logo-bienvenida {
+    transform: scale(1.035);
+}
+
+
+/* =========================================
+   3. ENCABEZADO Y MENÚ
+========================================= */
+
+.site-header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 254, 250, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(49, 91, 54, 0.10);
+}
+
+.header-inner {
+    width: min(1200px, 90%);
+    min-height: 95px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo-header {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.main-nav a {
+    position: relative;
+    color: var(--negro);
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: var(--transicion);
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: var(--rojo-rubi);
+    transition: var(--transicion);
+}
+
+.main-nav a:hover,
+.main-nav a.active,
+.main-nav a.activo {
+    color: var(--verde-oscuro);
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after,
+.main-nav a.activo::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--verde-oscuro);
+    font-size: 2rem;
+    line-height: 1;
+}
+
+
+/* =========================================
+   4. BOTONES
+========================================= */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 27px;
+    border: 1px solid var(--verde-oscuro);
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: var(--transicion);
+}
+
+.btn:hover {
+    background: var(--verde-profundo);
+    border-color: var(--verde-profundo);
+    transform: translateY(-3px);
+    box-shadow: var(--sombra);
+}
+
+.btn-rubi {
+    background: var(--rojo-rubi);
+    border-color: var(--rojo-rubi);
+}
+
+.btn-rubi:hover {
+    background: #852631;
+    border-color: #852631;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--verde-oscuro);
+}
+
+.btn-outline:hover {
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+
+/* =========================================
+   5. ELEMENTOS GENERALES DE SECCIÓN
+========================================= */
+
+.seccion {
+    padding: 90px 8%;
+}
+
+.contenedor {
+    width: min(1150px, 100%);
+    margin: 0 auto;
+}
+
+.fondo-verde {
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+.etiqueta {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--rojo-rubi);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.titulo-seccion {
+    margin-bottom: 22px;
+    color: var(--verde-oscuro);
+    font-family: var(--serif);
+    font-size: clamp(2.1rem, 4vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.descripcion-seccion {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--gris);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.fondo-verde .etiqueta {
+    color: var(--verde-suave);
+}
+
+.fondo-verde .titulo-seccion {
+    color: var(--blanco);
+}
+
+.fondo-verde .descripcion-seccion {
+    color: var(--crema);
+}
+
+.seccion-encabezado {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+
+/* =========================================
+   6. PORTADA PRINCIPAL - INICIO
+========================================= */
+
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--verde-suave);
+}
+
+.hero-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 80px 10%;
+}
+
+.hero-texto h1 {
+    margin-bottom: 25px;
+    color: var(--verde-profundo);
+    font-family: var(--serif);
+    font-size: clamp(3rem, 5vw, 5rem);
+    font-weight: 400;
+    line-height: 1.05;
+}
+
+.hero-texto p {
+    max-width: 500px;
+    margin-bottom: 30px;
+    color: #4F594B;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.hero-texto .etiqueta {
+    color: var(--rojo-rubi);
+}
+
+.hero-imagen {
+    min-height: 550px;
+    overflow: hidden;
+    background: var(--verde);
+}
+
+.hero-imagen img {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.hero-imagen:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   7. HISTORIA Y FILOSOFÍA
+========================================= */
+
+.historia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.historia-imagen {
+    overflow: hidden;
+    background: var(--verde-suave);
+}
+
+.historia-imagen img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.historia-imagen:hover img {
+    transform: scale(1.04);
+}
+
+.historia-texto h2 {
+    margin-bottom: 25px;
+    color: var(--verde-claro);
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.historia-texto p {
+    margin-bottom: 18px;
+    color: var(--negro);
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   8. COLECCIÓN Y PRODUCTOS DESTACADOS
+========================================= */
+
+.productos-grid,
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--blanco);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: var(--transicion);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--sombra);
+}
+
+.product-card img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.04);
+}
+
+.product-info {
+    padding: 24px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+    color: var(--verde-oscuro);
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.product-info p {
+    color: var(--gris);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.product-info .precio,
+.product-info .price {
+    display: block;
+    margin-top: 12px;
+    color: var(--rojo-rubi);
+    font-weight: 700;
+}
+
+.product-card[hidden] {
+    display: none !important;
+}
+
+
+/* =========================================
+   9. FILTROS DE COLECCIÓN
+========================================= */
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.filter-btn {
+    padding: 11px 22px;
+    border: 1px solid var(--verde-oscuro);
+    background: transparent;
+    color: var(--verde-oscuro);
+    font-size: 0.82rem;
+    font-weight: 700;
+    transition: var(--transicion);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+
+/* =========================================
+   10. VALORES DE LA MARCA
+========================================= */
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.valor-card {
+    padding: 35px 28px;
+    background: var(--blanco);
+    border-bottom: 3px solid var(--verde);
+    text-align: center;
+    transition: var(--transicion);
+}
+
+.valor-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--sombra);
+    border-bottom-color: var(--rojo-rubi);
+}
+
+.valor-card h3 {
+    margin-bottom: 15px;
+    color: var(--verde-oscuro);
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.valor-card p {
+    color: var(--gris);
+    font-size: 0.92rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   11. BANNERS Y SECCIONES VERDES
+========================================= */
+
+.fondo-verde .valor-card {
+    color: var(--negro);
+}
+
+.fondo-verde .valor-card h3 {
+    color: var(--verde-oscuro);
+}
+
+.fondo-verde .valor-card p {
+    color: var(--gris);
+}
+
+
+/* =========================================
+   12. CONTACTO
+========================================= */
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 55px;
+}
+
+.contacto-info h2 {
+    margin-bottom: 20px;
+    color: var(--verde-oscuro);
+    font-family: var(--serif);
+    font-size: 2.5rem;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.contacto-info p {
+    margin-bottom: 20px;
+    color: var(--gris);
+    line-height: 1.9;
+}
+
+.contacto-info h3 {
+    margin: 20px 0 5px;
+    color: var(--verde-oscuro);
+    font-size: 1rem;
+}
+
+.contacto-info a {
+    color: var(--rojo-rubi);
+    transition: var(--transicion);
+}
+
+/* BOTÓN DE REDES SOCIALES Y CONTACTO */
+.contacto-info a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    margin-top: 8px;
+    background-color: var(--rojo-rubi);
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 700;
+    border: 2px solid var(--rojo-rubi);
+    border-radius: 6px;
+    transition: var(--transicion);
+}
+
+.contacto-info a:hover {
+    background-color: var(--verde-oscuro);
+    border-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+
+
+
+
+/* =========================================
+   13. FORMULARIO DE CONTACTO
+========================================= */
+
+.contact-form {
+    padding: 40px;
+    background: var(--blanco);
+    box-shadow: var(--sombra);
+}
+
+.contact-form h2 {
+    margin-bottom: 25px;
+    color: var(--verde-oscuro);
+    font-family: var(--serif);
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--verde-oscuro);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #D8D8CF;
+    outline: none;
+    background: #FCFBF7;
+    color: var(--negro);
+    transition: var(--transicion);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgba(120, 169, 77, 0.13);
+}
+
+.contact-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+#formStatus {
+    margin-top: 15px;
+    color: var(--verde-oscuro);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   14. PIE DE PÁGINA
+========================================= */
+
+.site-footer {
+    padding: 65px 8% 25px;
+    background: var(--verde-profundo);
+    color: var(--blanco);
+}
+
+.footer-inner {
+    width: min(1150px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 45px;
+}
+
+.site-footer h3 {
+    margin-bottom: 18px;
+    color: var(--verde-suave);
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.site-footer p {
+    color: rgba(255, 254, 250, 0.78);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+.site-footer ul {
+    list-style: none;
+}
+
+.site-footer li {
+    margin-bottom: 10px;
+}
+
+.site-footer a {
+    color: rgba(255, 254, 250, 0.82);
+    font-size: 0.9rem;
+    transition: var(--transicion);
+}
+
+.site-footer a:hover {
+    color: var(--verde-suave);
+}
+
+.footer-bottom {
+    width: min(1150px, 100%);
+    margin: 45px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+}
+
+
+/* =========================================
+   15. DETALLES Y EFECTOS
+========================================= */
+
+.texto-centro {
+    text-align: center;
+}
+
+.seccion-clara {
+    background: var(--blanco);
+}
+
+.seccion-suave {
+    background: var(--verde-suave);
+}
+
+.separador {
+    width: 65px;
+    height: 3px;
+    margin: 25px 0;
+    background: var(--rojo-rubi);
+}
+
+.fondo-verde .separador {
+    background: var(--verde-suave);
+}
+
+
+/* =========================================
+   16. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    .header-inner {
+        min-height: 75px;
+        width: 90%;
+    }
+
+    .logo-header {
+        width: 62px;
+        height: 62px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: var(--blanco);
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-texto {
+        padding: 70px 8%;
+    }
+
+    .hero-imagen,
+    .hero-imagen img {
+        min-height: 400px;
+    }
+
+    .productos-grid,
+    .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .historia-grid,
+    .contacto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 40px;
+    width: 100%;
+}
+
+.contacto-info,
+.contact-form {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+}
+
+.contacto-info,
+.contact-form {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+    .historia-imagen img {
+        height: 430px;
+    }
+
+    .valores-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-inner {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .seccion {
+        padding: 75px 7%;
+    }
+
+
+
+/* =========================================
+   17. RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 550px) {
+
+    .seccion {
+        padding: 60px 7%;
+    }
+
+    .header-inner {
+        min-height: 70px;
+    }
+
+    .logo-header {
+        width: 55px;
+        height: 55px;
+    }
+
+    .hero-texto {
+        padding: 60px 7%;
+    }
+
+    .hero-texto h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-texto p {
+        font-size: 0.95rem;
+    }
+
+    .hero-imagen,
+    .hero-imagen img {
+        min-height: 330px;
+    }
+
+    .titulo-seccion {
+        font-size: 2.25rem;
+    }
+
+    .descripcion-seccion {
+        font-size: 0.92rem;
+    }
+
+    .productos-grid,
+    .catalog-grid,
+    .valores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 370px;
+    }
+
+    .historia-imagen img {
+        height: 350px;
+    }
+
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    .contacto-info h2 {
+        font-size: 2rem;
+    }
+
+    .filtros {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 10px 15px;
+        font-size: 0.76rem;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .site-footer {
+        padding: 50px 7% 20px;
+    }
+
+    .logo-bienvenida {
+        width: 95%;
+    }
+
+    .pantalla-bienvenida {
+        padding: 15px;
+    }
+
+    .btn {
+        padding: 13px 20px;
+        font-size: 0.76rem;
+    }
+}
+
+
+/* =========================================
+   18. PANTALLAS MUY PEQUEÑAS
+========================================= */
+
+@media (max-width: 360px) {
+
+    .hero-texto h1 {
+        font-size: 2.3rem;
+    }
+
+    .titulo-seccion {
+        font-size: 1.9rem;
+    }
+
+    .contact-form {
+        padding: 20px 15px;
+    }
+
+    .filter-btn {
+        padding: 9px 11px;
+    }
+}

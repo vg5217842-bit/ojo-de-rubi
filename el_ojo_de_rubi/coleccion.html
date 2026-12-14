@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explora las prendas intervenidas y transformadas de El Ojo de Rubí.">
+
+    <title>Colección | El Ojo de Rubí</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a href="inicio.html" aria-label="Ir al inicio">
+                <img
+                    src="img/logo-ojo-de-rubi.jpg"
+                    alt="El Ojo de Rubí"
+                    class="logo-header"
+                >
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="coleccion.html" class="activo">Colección</a>
+                <a href="nosotros.html">Nuestra historia</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section class="seccion fondo-verde">
+
+            <div class="contenedor">
+
+                <span class="etiqueta" style="color:#E7B3B3;">
+                    EXPLORA NUESTRA PROPUESTA
+                </span>
+
+                <h1 class="titulo-seccion" style="color:#FFFFFF;">
+                    Colección El Ojo de Rubí
+                </h1>
+
+                <p class="descripcion-seccion" style="color:#E5EBD9;">
+                    Prendas seleccionadas, intervenidas y transformadas
+                    para dar vida a una forma diferente de vestir.
+                    Cada pieza es una oportunidad para crear algo único.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- INTRODUCCIÓN Y GALERÍA -->
+        <section class="seccion">
+
+            <div class="contenedor">
+
+                <span class="etiqueta">
+                    MÁS QUE UNA PRENDA
+                </span>
+
+                <h2 class="titulo-seccion">
+                    Cada pieza tiene algo que contar.
+                </h2>
+
+                <p class="descripcion-seccion">
+                    Nuestra colección representa la creatividad aplicada
+                    a la reutilización textil. Exploramos estilos,
+                    combinaciones e intervenciones que permiten
+                    transformar prendas de segunda mano en propuestas
+                    con identidad propia.
+                </p>
+
+                <!-- FILTROS -->
+                <div class="filtros">
+
+                    <button type="button"
+                            class="filter-btn active"
+                            data-filter="todas">
+                        Todas
+                    </button>
+
+                    <button type="button"
+                            class="filter-btn"
+                            data-filter="urbano">
+                        Urbano
+                    </button>
+
+                    <button type="button"
+                            class="filter-btn"
+                            data-filter="casual">
+                        Casual
+                    </button>
+
+                    <button type="button"
+                            class="filter-btn"
+                            data-filter="creativo">
+                        Creativo
+                    </button>
+
+                </div>
+
+                <!-- GALERÍA DE NUEVE PRENDAS -->
+                <div class="catalog-grid">
+
+                    <article class="product-card" data-category="urbano">
+
+                        <img src="img/foto1.jpg"
+                             alt="Prenda uno de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">URBANO</span>
+                            <h3>Identidad urbana</h3>
+                            <p>
+                                Una prenda con carácter y una nueva
+                                oportunidad para destacar.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="casual">
+
+                        <img src="img/foto2.jpg"
+                             alt="Prenda dos de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">CASUAL</span>
+                            <h3>Esencia cotidiana</h3>
+                            <p>
+                                Comodidad y personalidad en una
+                                propuesta diferente.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="creativo">
+
+                        <img src="img/foto3.jpg"
+                             alt="Prenda tres de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">CREATIVO</span>
+                            <h3>Expresión libre</h3>
+                            <p>
+                                Una forma de expresar tu estilo
+                                a través de la creatividad.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="urbano">
+
+                        <img src="img/foto4.jpg"
+                             alt="Prenda cuatro de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">URBANO</span>
+                            <h3>Otra perspectiva</h3>
+                            <p>
+                                Una propuesta para quienes buscan
+                                vestir de manera diferente.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="casual">
+
+                        <img src="img/foto5.jpg"
+                             alt="Prenda cinco de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">CASUAL</span>
+                            <h3>Segunda oportunidad</h3>
+                            <p>
+                                Una nueva historia para una prenda
+                                que merece seguir siendo utilizada.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="creativo">
+
+                        <img src="img/foto6.jpg"
+                             alt="Prenda seis de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">CREATIVO</span>
+                            <h3>Estilo sin etiquetas</h3>
+                            <p>
+                                Creatividad y autenticidad en
+                                cada detalle.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="urbano">
+
+                        <img src="img/foto7.jpg"
+                             alt="Prenda siete de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">URBANO</span>
+                            <h3>Personalidad propia</h3>
+                            <p>
+                                Una pieza que demuestra que cada
+                                estilo puede ser único.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="casual">
+
+                        <img src="img/foto8.jpg"
+                             alt="Prenda ocho de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">CASUAL</span>
+                            <h3>Renovación</h3>
+                            <p>
+                                Una nueva manera de aprovechar
+                                y disfrutar la moda.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="product-card" data-category="creativo">
+
+                        <img src="img/foto9.jpg"
+                             alt="Prenda nueve de El Ojo de Rubí"
+                             loading="lazy">
+
+                        <div class="product-info">
+                            <span class="etiqueta">CREATIVO</span>
+                            <h3>Una nueva historia</h3>
+                            <p>
+                                Una prenda más, una posibilidad
+                                más para expresarte.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PERSONALIZACIÓN -->
+        <section class="seccion fondo-verde">
+
+            <div class="contenedor">
+
+                <span class="etiqueta" style="color:#E7B3B3;">
+                    CREA ALGO DIFERENTE
+                </span>
+
+                <h2 class="titulo-seccion" style="color:#FFFFFF;">
+                    Una prenda, muchas posibilidades.
+                </h2>
+
+                <p class="descripcion-seccion" style="color:#E5EBD9;">
+                    ¿Tienes una idea para transformar una prenda?
+                    En El Ojo de Rubí creemos que la creatividad
+                    también puede ser personalizada.
+                </p>
+
+                <br><br>
+
+                <a href="contacto.html" class="btn btn-rubi">
+                    Consultar personalización
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <div>
+                <h3>El Ojo de Rubí</h3>
+                <p>
+                    Moda sostenible, creatividad y prendas
+                    transformadas con una nueva historia.
+                </p>
+            </div>
+
+            <div>
+                <h3>Explora</h3>
+                <a href="inicio.html">Inicio</a>
+                <a href="coleccion.html">Colección</a>
+                <a href="nosotros.html">Nuestra historia</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+
+            <div>
+                <h3>Encuéntranos</h3>
+                <p>Chicoloapan de Juárez, Estado de México.</p>
+                <p>Presencia en Texcoco y Chimalhuacán.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span class="year"></span> El Ojo de Rubí.
+                Todos los derechos reservados.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
