@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ponte en contacto con El Ojo de Rubí para conocer nuestras prendas y solicitar personalizaciones.">
+    <title>Contacto | El Ojo de Rubí</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="inicio.html" class="logo-header">
+                <img src="img/logo-ojo-de-rubi.jpg" alt="Logotipo de El Ojo de Rubí">
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav">
+                <a href="inicio.html">Inicio</a>
+                <a href="coleccion.html">Colección</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html" class="active">Contacto</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="seccion fondo-verde">
+            <div class="contenedor">
+                <span class="etiqueta">Hablemos</span>
+
+                <h1 class="titulo-seccion">
+                    Cada gran transformación comienza con una idea.
+                </h1>
+
+                <p class="descripcion-seccion">
+                    ¿Te interesa alguna prenda? ¿Tienes una idea para
+                    personalizar tu ropa? Nos encantará conocerla.
+                </p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor contacto-grid">
+
+                <div class="contacto-info">
+
+                    <span class="etiqueta">Conecta con nosotros</span>
+
+                    <h2 class="titulo-seccion">
+                        Estamos para escucharte.
+                    </h2>
+
+                    <p>
+                        Si quieres conocer más sobre nuestras prendas,
+                        consultar por una personalización o compartir
+                        alguna propuesta, puedes ponerte en contacto
+                        con El Ojo de Rubí.
+                    </p>
+
+                    <div class="contacto-dato">
+                        <h3>Ubicación</h3>
+                        <p>Chicoloapan de Juárez, Estado de México.</p>
+                        <p>Atención en zonas cercanas como Texcoco
+                        y Chimalhuacán.</p>
+                    </div>
+
+                    <div class="contacto-red">
+    <h3>Síguenos en Instagram</h3>
+    <p>
+        Descubre nuestras prendas, diseños y nuevas creaciones.
+    </p>
+
+    <a href="https://www.instagram.com/the_ruby_eye?lqvp=MWo0YTcwYTE3MGY0bA=="
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-rubi">
+        Visitar Instagram
+    </a>
+</div>
+
+                       
+
+                    
+
+                </div>
+
+                <div class="contact-form">
+
+                    <h2>Envíanos un mensaje</h2>
+
+                    <p>
+                        Completa los siguientes datos para compartir
+                        tu consulta.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <label for="nombre">Nombre completo</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Escribe tu nombre"
+                            required
+                        >
+
+                        <label for="correo">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="ejemplo@correo.com"
+                            required
+                        >
+
+                        <label for="asunto">¿Qué te interesa?</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="coleccion">Conocer la colección</option>
+                            <option value="personalizacion">Personalizar una prenda</option>
+                            <option value="informacion">Solicitar información</option>
+                            <option value="colaboracion">Proponer una colaboración</option>
+                            <option value="otro">Otro asunto</option>
+                        </select>
+
+                        <label for="mensaje">Tu mensaje</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="5"
+                            placeholder="Cuéntanos qué necesitas..."
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="btn btn-rubi">
+                            Enviar mensaje
+                        </button>
+
+                        <p id="formStatus" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="seccion fondo-crema">
+            <div class="contenedor">
+                <span class="etiqueta">El Ojo de Rubí</span>
+
+                <h2 class="titulo-seccion">
+                    Tu estilo también puede contar una historia.
+                </h2>
+
+                <p class="descripcion-seccion">
+                    Descubre una manera diferente de vestir, reutilizar
+                    y expresar tu personalidad.
+                </p>
+
+                <a href="coleccion.html" class="btn">
+                    Explorar colección
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="contenedor footer-inner">
+
+            <div>
+                <h3>El Ojo de Rubí</h3>
+                <p>Moda con identidad, creatividad y conciencia.</p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    © <span class="year"></span> El Ojo de Rubí.
+                    Todos los derechos reservados.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
